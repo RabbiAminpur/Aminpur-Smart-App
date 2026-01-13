@@ -1,0 +1,7 @@
+{
+  "name": "Aminpur Smart Guide",
+  "description": "A premium, immersive local guide for Aminpur, featuring educational institutions and tourist destinations with a modern Android-inspired UI.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
